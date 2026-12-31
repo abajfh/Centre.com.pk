@@ -1,4 +1,4 @@
-# 🌐 Centre.com.pk — The Ultimate Complete Directory (All 54+ Tools, 50+ Guides & Every Page)
+# 🌐 Centre.com.pk (All 54+ Tools, )
 
 **Every single tool, every single guide, every single page — all in one repository.**
 
